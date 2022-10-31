@@ -1,5 +1,5 @@
 {
-    subject: 'hello',
-    status: 'world',
-    color: 'blue'
+    subject: "hello",
+    status: "world",
+    color: "blue"
 }
